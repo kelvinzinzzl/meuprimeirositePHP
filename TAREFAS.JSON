@@ -1,0 +1,25 @@
+{
+  "kelvin yuri moreira de oliveira"
+  "idade: 25,
+  "naturalidade": "cascavel",
+  "nacionalidade": "brasil"
+},
+{
+  "nome": "luzia moreira da silva ",
+  "idade": 35,
+  "naturalidade": "cascavel",
+  "nacionalidade": "brasil"
+},
+}
+   "nome": "fernando moreira de oliveira"
+   "idade": 45,
+   "naturalidade": "curitiba", 
+   "nacionalidade":"brasil",
+   "idade_filhos":[17]
+   "info_filhos": {
+   "nomes": ["kelvin yuri moreira de oliveira"]
+     }
+},
+{
+  "nome":"fernando moreira de oliveira"
+}
